@@ -275,12 +275,8 @@ Wake-On-ESP/
 
 ### 📸 Скриншоты
 
-![LightConnect](screenshots/Screen1.png) ![Приложение 1](screenshots/Screen2.png)
-
-![Приложение 2](screenshots/Screen3.png) ![Приложение 3](screenshots/Screen4.png)
-
-![WEB 1](screenshots/Screen5.png) ![WEB 2](screenshots/Screen6.png)
-
+![LightConnect](screenshots/Screen1.png) ![Приложение 1](screenshots/Screen2.png) ![Приложение 2](screenshots/Screen3.png)
+![Приложение 3](screenshots/Screen4.png) ![WEB 1](screenshots/Screen5.png) ![WEB 2](screenshots/Screen6.png)
 ![WEB 3](screenshots/Screen7.png)
 
 ---
