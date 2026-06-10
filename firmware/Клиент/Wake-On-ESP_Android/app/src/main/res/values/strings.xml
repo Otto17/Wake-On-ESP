@@ -1,0 +1,80 @@
+<!--
+  Copyright (c) 2026 Otto
+  License: GPL-3.0-or-later (see LICENSE)
+-->
+
+<resources>
+    <string name="app_name">Wake-On-ESP</string>
+    <string name="setup_title">Настройка подключения</string>
+    <string name="hint_host">IP адрес или домен</string>
+    <string name="hint_port">Порт</string>
+    <string name="hint_key">32-байтовый ключ (HEX)</string>
+    <string name="btn_connect">Подключиться</string>
+    <string name="btn_scan_qr">Сканировать QR-код</string>
+    <string name="btn_paste">Вставить</string>
+    <string name="status_online">ПК включён</string>
+    <string name="status_offline">ПК выключен</string>
+    <string name="status_unknown">Нет данных</string>
+    <string name="btn_power_on">▶ Включить</string>
+    <string name="btn_power_off">⏸ Выключить</string>
+    <string name="btn_force_off">Force Off</string>
+    <string name="temp_format">%.1f°C</string>
+    <string name="no_sensor">—</string>
+    <string name="confirm_force_title">Жёсткое выключение?</string>
+    <string name="confirm_force_msg">ПК будет принудительно выключен. Несохранённые данные могут быть потеряны.</string>
+    <string name="btn_cancel">Отмена</string>
+    <string name="btn_confirm">Выключить</string>
+    <string name="tab_main">Управление</string>
+    <string name="tab_info">Информация</string>
+    <string name="tab_settings">Настройки</string>
+    <string name="settings_saved">Настройки сохранены</string>
+    <string name="error_host_empty">Введите IP или домен</string>
+    <string name="error_key_invalid">Ключ должен быть 32 байта: 64 HEX или формат 0xNN,0xNN,…</string>
+    <string name="error_connection">Ошибка подключения</string>
+    <string name="info_reboot_title">Перезагрузка ESP</string>
+    <string name="info_reboot_msg">Перезагрузить ESP-устройство?</string>
+    <string name="connecting">Подключение…</string>
+    <string name="refreshing">Обновление…</string>
+    <string name="key_saved_hint">Ключ сохранён (не отображается)</string>
+    <string name="save_settings">Сохранить</string>
+    <string name="label_ssid">Сеть (SSID)</string>
+    <string name="label_ip">IP адрес</string>
+    <string name="label_mac">MAC адрес</string>
+    <string name="label_rssi">Уровень сигнала</string>
+    <string name="label_heap">Свободная память</string>
+    <string name="label_flash">Flash память</string>
+    <string name="label_cpu">Частота CPU</string>
+    <string name="label_uptime">Время работы ESP</string>
+    <string name="label_firmware">Версия ESP</string>
+    <string name="label_app_version">Версия приложения</string>
+    <string name="label_sdk">SDK</string>
+    <string name="label_compile">Дата сборки ESP</string>
+    <string name="btn_reboot_esp">Перезагрузить ESP</string>
+    <string name="no_data">Нет данных</string>
+    <string name="info_loading">Загрузка…</string>
+    <string name="perm_camera_needed">Разрешите доступ к камере для сканирования QR-кода</string>
+    <string name="esp_address_connected">Подключено: %1$s:%2$d</string>
+
+    <!-- Новые строки -->
+    <string name="toolbar_title">Wake-On-ESP</string>
+    <string name="status_connected">● Подключено</string>
+    <string name="setup_subtitle">Настройте подключение к устройству</string>
+    <string name="setup_icon_description">Иконка приложения</string>
+    <string name="section_connection">ПОДКЛЮЧЕНИЕ</string>
+    <string name="section_cipher_key">КЛЮЧ ШИФРОВАНИЯ</string>
+    <string name="default_port">8888</string>
+    <string name="hint_key_source">Ключ берётся из WEB-интерфейса ESP или сканируется QR-код</string>
+    <string name="tagline">Удалённое управление ПК</string>
+    <string name="label_pc_state">Состояние ПК</string>
+    <string name="emoji_thermometer">🌡</string>
+    <string name="section_control">Управление</string>
+    <string name="force_off_description">Force off — принудительное выключение ПК</string>
+    <string name="section_system_info">Системная информация</string>
+    <string name="section_connection_lower">Подключение</string>
+    <string name="section_cipher_key_lower">Ключ шифрования</string>
+    <string name="btn_change_key">Изменить</string>
+    <string name="section_esp_control">Управление ESP</string>
+    <string name="btn_disconnect">Отключиться</string>
+    <string name="info_row_label_default">Параметр</string>
+    <string name="info_row_value_default">—</string>
+</resources>

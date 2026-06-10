@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--
+  Copyright (c) 2026 Otto
+  License: GPL-3.0-or-later (see LICENSE)
+-->
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:paddingVertical="10dp"
+    android:baselineAligned="false"
+    android:gravity="center_vertical">
+
+    <!-- Метка -->
+    <TextView
+        android:id="@+id/tvInfoLabel"
+        android:layout_width="0dp"
+        android:layout_weight="0.5"
+        android:layout_height="wrap_content"
+        android:text="@string/label_rssi"
+        android:textColor="@color/text_secondary"
+        android:textSize="13sp"/>
+
+    <!-- Значение: шкала + текст -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_weight="0.5"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical|end"
+        android:baselineAligned="false">
+
+        <!-- Шкала RSSI: 4 столбика разной высоты -->
+        <LinearLayout
+            android:id="@+id/rssiBarContainer"
+            android:layout_width="wrap_content"
+            android:layout_height="14dp"
+            android:orientation="horizontal"
+            android:gravity="bottom"
+            android:layout_marginEnd="6dp"
+            android:baselineAligned="false">
+
+            <View
+                android:id="@+id/rssiBar1"
+                android:layout_width="4dp"
+                android:layout_height="4dp"
+                android:layout_marginEnd="2dp"
+                android:background="@drawable/bg_rssi_bar"/>
+
+            <View
+                android:id="@+id/rssiBar2"
+                android:layout_width="4dp"
+                android:layout_height="7dp"
+                android:layout_marginEnd="2dp"
+                android:background="@drawable/bg_rssi_bar"/>
+
+            <View
+                android:id="@+id/rssiBar3"
+                android:layout_width="4dp"
+                android:layout_height="10dp"
+                android:layout_marginEnd="2dp"
+                android:background="@drawable/bg_rssi_bar"/>
+
+            <View
+                android:id="@+id/rssiBar4"
+                android:layout_width="4dp"
+                android:layout_height="14dp"
+                android:background="@drawable/bg_rssi_bar"/>
+
+        </LinearLayout>
+
+        <!-- Текст: "68% (-66 dBm)" -->
+        <TextView
+            android:id="@+id/tvRssiValue"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/no_sensor"
+            android:textColor="@color/rssi_good"
+            android:textSize="13sp"
+            android:fontFamily="monospace"
+            android:gravity="end"/>
+
+    </LinearLayout>
+
+</LinearLayout>

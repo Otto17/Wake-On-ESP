@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--
+  Copyright (c) 2026 Otto
+  License: GPL-3.0-or-later (see LICENSE)
+-->
+
+<resources>
+    <!-- Основная палитра -->
+    <color name="primary">#1565C0</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="primary_light">#1976D2</color>
+    <color name="accent">#00B0FF</color>
+
+    <!-- Фоны -->
+    <color name="background">#080C18</color>
+    <color name="surface">#0E1422</color>
+    <color name="surface_card">#141B2D</color>
+    <color name="surface_elevated">#1A2236</color>
+
+    <!-- Статусы -->
+    <color name="online_green">#00E676</color>
+    <color name="online_green_dim">#0D3D26</color>
+    <color name="offline_red">#FF5252</color>
+    <color name="offline_red_dim">#3D1212</color>
+    <color name="warning_yellow">#FFD740</color>
+    <color name="temp_color">#38bdf8</color>
+    <color name="temp_bg">#0D1E2E</color>
+    <color name="temp_stroke">#1A4A6A</color>
+
+    <!-- Кнопка Power ON (зелёная) -->
+    <color name="btn_power_on">#00C853</color>
+    <color name="btn_power_on_text">#003311</color>
+
+    <!-- Кнопка Power OFF (красная) -->
+    <color name="btn_power_off">#C62828</color>
+    <color name="btn_power_off_text">#FFEBEE</color>
+
+    <!-- Кнопка Force Off -->
+    <color name="force_off_bg">#2A1218</color>
+    <color name="force_off_stroke">#FF4D6D</color>
+    <color name="force_off_text">#FF8A9A</color>
+
+    <!-- Текст -->
+    <color name="text_primary">#F0F4FF</color>
+    <color name="text_secondary">#7B8EB8</color>
+    <color name="text_hint">#3D4F72</color>
+    <color name="text_disabled">#2A3450</color>
+
+    <!-- Разделители -->
+    <color name="divider">#1A2236</color>
+    <color name="stroke">#1E2D4A</color>
+
+    <!-- Прочее -->
+    <color name="white_10">#1AFFFFFF</color>
+    <color name="white_20">#33FFFFFF</color>
+
+    <!-- RSSI -->
+    <color name="rssi_good">#00E676</color>
+    <color name="rssi_fair">#FFD740</color>
+    <color name="rssi_poor">#FF5252</color>
+    <color name="rssi_bar_inactive">#1A2236</color>
+</resources>

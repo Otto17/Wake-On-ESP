@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--
+  Copyright (c) 2026 Otto
+  License: GPL-3.0-or-later (see LICENSE)
+-->
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="16dp"
+        android:paddingTop="20dp"
+        android:paddingBottom="32dp">
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardInfo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardBackgroundColor="@color/surface_card"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="0dp"
+            app:strokeColor="@color/stroke"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/section_system_info"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="12sp"
+                    android:fontFamily="sans-serif-medium"
+                    android:letterSpacing="0.05"
+                    android:layout_marginBottom="16dp"/>
+
+                <LinearLayout
+                    android:id="@+id/layoutInfoContent"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <include layout="@layout/item_info_row" android:id="@+id/rowSsid"/>
+                    <include layout="@layout/item_info_row" android:id="@+id/rowIp"/>
+                    <include layout="@layout/item_info_row" android:id="@+id/rowMac"/>
+
+                    <!-- RSSI строка встроена напрямую (не include) -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:paddingVertical="10dp"
+                        android:baselineAligned="false"
+                        android:gravity="center_vertical">
+
+                        <!-- Метка -->
+                        <TextView
+                            android:id="@+id/tvRssiLabel"
+                            android:layout_width="0dp"
+                            android:layout_weight="0.5"
+                            android:layout_height="wrap_content"
+                            android:text="@string/label_rssi"
+                            android:textColor="@color/text_secondary"
+                            android:textSize="13sp"/>
+
+                        <!-- Значение: шкала + текст -->
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_weight="0.5"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical|end"
+                            android:baselineAligned="false">
+
+                            <!-- Шкала RSSI: 4 столбика разной высоты -->
+                            <LinearLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="14dp"
+                                android:orientation="horizontal"
+                                android:gravity="bottom"
+                                android:layout_marginEnd="6dp"
+                                android:baselineAligned="false">
+
+                                <View
+                                    android:id="@+id/rssiBar1"
+                                    android:layout_width="4dp"
+                                    android:layout_height="4dp"
+                                    android:layout_marginEnd="2dp"
+                                    android:background="@drawable/bg_rssi_bar"/>
+
+                                <View
+                                    android:id="@+id/rssiBar2"
+                                    android:layout_width="4dp"
+                                    android:layout_height="7dp"
+                                    android:layout_marginEnd="2dp"
+                                    android:background="@drawable/bg_rssi_bar"/>
+
+                                <View
+                                    android:id="@+id/rssiBar3"
+                                    android:layout_width="4dp"
+                                    android:layout_height="10dp"
+                                    android:layout_marginEnd="2dp"
+                                    android:background="@drawable/bg_rssi_bar"/>
+
+                                <View
+                                    android:id="@+id/rssiBar4"
+                                    android:layout_width="4dp"
+                                    android:layout_height="14dp"
+                                    android:background="@drawable/bg_rssi_bar"/>
+
+                            </LinearLayout>
+
+                            <!-- Текст: "68% (-66 dBm)" -->
+                            <TextView
+                                android:id="@+id/tvRssiValue"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/no_sensor"
+                                android:textColor="@color/rssi_good"
+                                android:textSize="13sp"
+                                android:fontFamily="monospace"
+                                android:gravity="end"/>
+
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+                    <include layout="@layout/item_info_row" android:id="@+id/rowHeap"/>
+                    <include layout="@layout/item_info_row" android:id="@+id/rowFlash"/>
+                    <include layout="@layout/item_info_row" android:id="@+id/rowCpu"/>
+                    <include layout="@layout/item_info_row" android:id="@+id/rowUptime"/>
+                    <include layout="@layout/item_info_row" android:id="@+id/rowFirmware"/>
+                    <include layout="@layout/item_info_row" android:id="@+id/rowSdk"/>
+                    <include layout="@layout/item_info_row" android:id="@+id/rowCompile"/>
+                    <include layout="@layout/item_info_row" android:id="@+id/rowAppVersion"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/layoutInfoLoading"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center"
+                    android:baselineAligned="false"
+                    android:paddingVertical="20dp"
+                    android:visibility="visible">
+
+                    <ProgressBar
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:indeterminateTint="@color/accent"
+                        android:layout_marginEnd="10dp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/info_loading"
+                        android:textColor="@color/text_secondary"
+                        android:textSize="14sp"/>
+
+                </LinearLayout>
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+    </LinearLayout>
+</ScrollView>
